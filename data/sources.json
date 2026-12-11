@@ -1,0 +1,15 @@
+{
+  "doi": "10.5281/zenodo.5705210",
+  "license": "cc-by-4.0",
+  "publisher_checksum": "md5:fa42de9df694d4640f97bcd82df266b5",
+  "sha256": "e2d480a18ffd6f10ea22f15bb7acee040b43e45b77e61651cf25b51b83942a39",
+  "members": {
+    "Spintronic emitters with induced magnetic anisotropy/VSM_hysteresis_STE.csv": "5faeb68ad731eff3bdb5dfe10022b43f35e8d01cf9f8e21c04c7557130a5b6c2",
+    "Spintronic emitters with induced magnetic anisotropy/TDS_hysteresis_mx_STE.csv": "6d33a69267a01b7151f617122669ec739245f7b41c41d4c2c3e149985bbbba87",
+    "Spintronic emitters with induced magnetic anisotropy/TDS_hysteresis_my_STE.csv": "3e4e594309884a9a66432c1c9d24afeb8183c8a67f41c94e9290a7ff1c9e368c",
+    "Spintronic emitters with induced magnetic anisotropy/TDS_polarization_rotation.csv": "b0084c3f5e4bbf5a6b218c1db15d19af3d8662a108647175e91d1f3a00418ed1"
+  },
+  "filename": "polarization control of terahertz spintronic emitters using uniaxial FeCoTbCoFeCo trilayers .zip",
+  "url": "https://zenodo.org/records/5705210/files/polarization%20control%20of%20terahertz%20spintronic%20emitters%20using%20uniaxial%20FeCoTbCoFeCo%20trilayers%20.zip",
+  "bytes": 108206
+}
